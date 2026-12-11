@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & Vite cache
+dist/
+.vite/
+
+# Testing & Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment & local files
+.env
+.env.*
+*.local
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
