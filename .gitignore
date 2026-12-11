@@ -1,6 +1,7 @@
 # Dependencies
 node_modules/
 
+
 # Build & Vite cache
 dist/
 .vite/
