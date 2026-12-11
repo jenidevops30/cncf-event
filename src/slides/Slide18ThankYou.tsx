@@ -14,7 +14,7 @@ export function Slide18ThankYou() {
         className="relative z-10 max-w-3xl flex flex-col items-center"
       >
         <div className="mb-5 inline-flex items-center gap-2 rounded-md border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1.5 text-sm font-medium text-cyan-300">
-          <span>CNCF Community Session · Cloud-Native Engineering</span>
+          <span>Cloud Native Community Surat · Cloud-Native Engineering</span>
         </div>
 
         <h1 className="font-display text-5xl font-semibold tracking-tight text-slate-50 sm:text-6xl lg:text-7xl">
@@ -22,9 +22,8 @@ export function Slide18ThankYou() {
         </h1>
 
         <p className="mt-4 text-xl text-slate-300">
-          Presented by <strong className="font-semibold text-white">Jeni Patel</strong> · CNCF
-          Community Session hosted by{' '}
-          <strong className="font-semibold text-sky-300">VideoSDK</strong>
+          Presented by <strong className="font-semibold text-white">Jeni Patel</strong> · Cloud
+          Native Community Surat
         </p>
 
         <div className="mt-7 glass-panel flex flex-col items-center rounded-2xl p-5">

@@ -12,7 +12,7 @@ export function Slide01Welcome() {
         className="relative z-10 max-w-4xl"
       >
         <div className="mb-6 inline-flex flex-wrap items-center gap-3 rounded-md border border-[#2496ED]/30 bg-[#2496ED]/10 px-3.5 py-1.5 text-sm font-medium text-sky-300">
-          <span>CNCF Community Session · Hosted by VideoSDK</span>
+          <span>Cloud Native Community Surat</span>
           <span className="text-slate-600">|</span>
           <span className="text-cyan-300">Cloud-Native Fundamentals</span>
         </div>
