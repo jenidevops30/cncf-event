@@ -34,3 +34,4 @@ npm run test:e2e     # Run Playwright E2E suite
 
 ## Attribution
 - Design refinement workflow guided by **Unslop** (Damir Sokolovsky, CC BY 4.0).
+"# cncf-event" 
